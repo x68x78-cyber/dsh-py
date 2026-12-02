@@ -1,0 +1,41 @@
+{
+  "name": "moments-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dsh/index.js",
+  "exports": {
+    ".": "./dsh/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "dsh/index.js",
+    "lib/client.js",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "dsh-desktop-workbenches"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "DSH Local Workbench",
+  "description": "朋友圈内容工作台——整理发布主题、照片、文案草稿、可见范围与发布节奏，本地保存、不联网。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/x68x78-cyber/dsh-py.git"
+  },
+  "homepage": "https://github.com/x68x78-cyber/dsh-py",
+  "bugs": {
+    "url": "https://github.com/x68x78-cyber/dsh-py/issues"
+  }
+}

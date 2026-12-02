@@ -1,0 +1,5 @@
+- insert:
+    - id: moments-workbench
+      name: moments-workbench
+      config:
+        root: !!js dshHomePath('moments-workbench')
